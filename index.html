@@ -19,27 +19,27 @@
                 <div>
                     <ul>
                         <li>
-                            <img src="icons/home.svg" alt="home_icon" width="40px">
+                            <img src="icons/home.svg" alt="home_icon" width="40px" class="icons">
                             <button class="panelButton">Home</button>
                         </li>
                         <li>
-                            <img src="icons/card-account-details.svg" alt="profile_icon" width="40px">
+                            <img src="icons/card-account-details.svg" alt="profile_icon" width="40px"  class="icons">
                             <button class="panelButton">Profile</button>
                         </li>
                         <li>
-                            <img src="icons/message-reply.svg" alt="messages_icon" width="40px">
+                            <img src="icons/message-reply.svg" alt="messages_icon" width="40px"  class="icons">
                             <button class="panelButton">Messages</button>
                         </li>
                         <li>
-                            <img src="icons/clock-time-five.svg" alt="clock_history_icon" width="40px">
+                            <img src="icons/clock-time-five.svg" alt="clock_history_icon" width="40px"  class="icons">
                             <button class="panelButton">History</button>
                         </li>
                         <li>
-                            <img src="icons/note-multiple.svg" alt="tasks_icon" width="40px">
+                            <img src="icons/note-multiple.svg" alt="tasks_icon" width="40px"  class="icons">
                             <button class="panelButton">Tasks</button>
                         </li>
                         <li>
-                            <img src="icons/account-group.svg" alt="communities_group_icon" width="40px">
+                            <img src="icons/account-group.svg" alt="communities_group_icon" width="40px"  class="icons">
                             <button class="panelButton">Communities</button>
                         </li>
                     </ul>
@@ -47,15 +47,15 @@
                 <div>
                     <ul>
                         <li>
-                            <img src="icons/cog.svg" alt="settings_cog_icon" width="40px">
+                            <img src="icons/cog.svg" alt="settings_cog_icon" width="40px"  class="icons">
                             <button class="panelButton">Settings</button>
                         </li>
                         <li>
-                            <img src="icons/help-box.svg" alt="support_icon" width="40px">
+                            <img src="icons/help-box.svg" alt="support_icon" width="40px"  class="icons">
                             <button class="panelButton">Support</button>
                         </li>
                         <li>
-                            <img src="icons/shield-check.svg" alt="privacy_icon" width="40px">
+                            <img src="icons/shield-check.svg" alt="privacy_icon" width="40px"  class="icons">
                             <button class="panelButton">Privacy</button>
                         </li>
                     </ul>
@@ -65,23 +65,23 @@
 
 
         <div id="headerGrid">
-            <div>
-                <img src="icons/magnify.svg" alt="search_icon" width="40px">
+            <div id="searchBox">
+                <img src="icons/magnify.svg" alt="search_icon" width="40px"  class="icons">
                 <input type="search" name="search" id="search">
             </div>
-            <div>
+            <div id="userProfileOne">
                 <img src="images/red-ring-eye.jpeg" width="70px" alt="profile_picture">
                 <div>
                     <h4>Hi there,</h4>
                     <h2>Morgan Oakley (@morgan)</h2>
                 </div>
             </div>
-            <div>
-                <img src="icons/bell-outline.svg" alt="bell_icon" width="50px">
-                <img src="images/red-ring-eye.jpeg" width="70px" alt="profile_picture">
+            <div id="profileTwo">
+                <img src="icons/bell-outline.svg" alt="bell_icon" width="50px"  class="icons">
+                <img src="images/red-ring-eye.jpeg" width="70px" alt="profile_picture" id="profileImage">
                 <h3>Morgan Oakley</h3>
             </div>
-            <div>
+            <div id="linksButtons">
                 <button>New</button>
                 <button>Upload</button>
                 <button>Share</button>
@@ -89,14 +89,79 @@
         </div>
 
         <div id="mainBody">
-            <div id="projectsGrid">
-                <div></div>
-                <div></div>
-                <div></div>
-                <div></div>
-                <div></div>
-                <div></div>
-            </div>
+            <div id="projects">
+                <div>
+                    <h1>Your Projects</h1>
+                </div>
+                <div id="projectsGrid">
+                    <div class="projectItem">
+                    <div>
+                        <h2>Title</h2>
+                        <p>Content Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                    <div>
+                        <img src="icons/star-check-outline.svg" alt="star_check_icon" class="projectIcons">
+                        <img src="icons/eye-plus-outline.svg" alt="eye_plus_icon"  class="projectIcons">
+                        <img src="icons/source-fork.svg" alt="source-fork_icon"  class="projectIcons">
+                    </div>
+                    </div>
+                    <div class="projectItem">
+                    <div>
+                        <h2>Title</h2>
+                        <p>Content Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                    <div>
+                        <img src="icons/star-check-outline.svg" alt="star_check_icon" class="projectIcons">
+                        <img src="icons/eye-plus-outline.svg" alt="eye_plus_icon"  class="projectIcons">
+                        <img src="icons/source-fork.svg" alt="source-fork_icon"  class="projectIcons">
+                    </div>
+                    </div>    
+                    <div  class="projectItem">
+                    <div>
+                        <h2>Title</h2>
+                        <p>Content Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                    <div>
+                        <img src="icons/star-check-outline.svg" alt="star_check_icon" class="projectIcons">
+                        <img src="icons/eye-plus-outline.svg" alt="eye_plus_icon"  class="projectIcons">
+                        <img src="icons/source-fork.svg" alt="source-fork_icon"  class="projectIcons">
+                    </div>
+                    </div>    
+                    <div  class="projectItem">
+                    <div>
+                        <h2>Title</h2>
+                        <p>Content Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                    <div>
+                        <img src="icons/star-check-outline.svg" alt="star_check_icon" class="projectIcons">
+                        <img src="icons/eye-plus-outline.svg" alt="eye_plus_icon"  class="projectIcons">
+                        <img src="icons/source-fork.svg" alt="source-fork_icon"  class="projectIcons">
+                    </div>
+                    </div>    
+                    <div  class="projectItem">
+                    <div>
+                        <h2>Title</h2>
+                        <p>Content Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                    <div>
+                        <img src="icons/star-check-outline.svg" alt="star_check_icon" class="projectIcons">
+                        <img src="icons/eye-plus-outline.svg" alt="eye_plus_icon"  class="projectIcons">
+                        <img src="icons/source-fork.svg" alt="source-fork_icon"  class="projectIcons">
+                    </div>
+                    </div>    
+                    <div  class="projectItem">
+                    <div>
+                        <h2>Title</h2>
+                        <p>Content Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                    <div>
+                        <img src="icons/star-check-outline.svg" alt="star_check_icon" class="projectIcons">
+                        <img src="icons/eye-plus-outline.svg" alt="eye_plus_icon"  class="projectIcons">
+                        <img src="icons/source-fork.svg" alt="source-fork_icon"  class="projectIcons">
+                    </div>
+                    </div>    
+                </div>
+            </div>    
             <div id="announcements">
                 <div id="announcementContent">
                     <div class="announcementBox">
@@ -114,7 +179,7 @@
                 </div>
             </div>
             <div id="trending">
-                <div id="tendingContent">
+                <div id="trendingContent">
                     <div class="trendingProfiles">
                         <div class="trendingProfilePicture">
                             <img src="" alt="profile_picture">
